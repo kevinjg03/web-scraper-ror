@@ -1,0 +1,15 @@
+<h1>Scraping finalizado</h1>
+
+<p>La URL analizada fue:</p>
+
+<p>
+  <strong><%= @scraping_request.url %></strong>
+</p>
+
+<p>Resultados:</p>
+
+<ul>
+  <li>Titulo: <%= @scraping_request.title.presence || "No encontrado" %></li>
+  <li>Descripcion: <%= @scraping_request.description.presence || "No encontrada" %></li>
+  <li>Cantidad de enlaces: <%= @scraping_request.links_count || 0 %></li>
+</ul>

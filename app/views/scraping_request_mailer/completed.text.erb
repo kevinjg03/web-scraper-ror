@@ -1,0 +1,9 @@
+Scraping finalizado
+
+URL:
+<%= @scraping_request.url %>
+
+Resultados:
+Titulo: <%= @scraping_request.title.presence || "No encontrado" %>
+Descripcion: <%= @scraping_request.description.presence || "No encontrada" %>
+Cantidad de enlaces: <%= @scraping_request.links_count || 0 %>

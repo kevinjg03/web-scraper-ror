@@ -1,0 +1,13 @@
+<h1>El scraping fallo</h1>
+
+<p>No se pudo analizar la URL:</p>
+
+<p>
+  <strong><%= @scraping_request.url %></strong>
+</p>
+
+<p>Error:</p>
+
+<p>
+  <%= @scraping_request.error_message.presence || "No se registro un mensaje de error." %>
+</p>

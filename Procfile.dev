@@ -1,0 +1,4 @@
+
+web: bin/rails s
+vite: bin/vite dev
+jobs: ruby bin/jobs

@@ -1,0 +1,23 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  url: https://example.com
+  status: completed
+  title: Example Domain
+  description: Example page
+  links_count: 1
+  error_message:
+  started_at: 2026-06-30 17:31:22
+  finished_at: 2026-06-30 17:31:22
+  user_email: student@example.com
+
+two:
+  url: https://rubyonrails.org
+  status: pending
+  title:
+  description:
+  links_count:
+  error_message:
+  started_at:
+  finished_at:
+  user_email: teacher@example.com
